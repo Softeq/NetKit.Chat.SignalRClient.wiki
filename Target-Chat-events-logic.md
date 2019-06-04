@@ -24,7 +24,7 @@
 
 ### InviteMemberAsync
 1. MemberJoined (added member connectionsIds, should be personalized). ChannelSummaryResponse
-2. System Message - MemberInvited - MessageAdded (all connections related to channel members). MessageResponse
+2. System Message - MemberJoined - MessageAdded (all connections related to channel members). MessageResponse
 
 ### InviteMultipleMembersAsync
 1. MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse
