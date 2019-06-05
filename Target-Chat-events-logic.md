@@ -11,7 +11,7 @@
 
 ### AddMessageAsync
 1. MessageAdded (all except caller connectionId). MessageResponse
-2._Pass clientConnectionId in request model to exclude caller notification._
+2. _Pass clientConnectionId in request model to exclude caller notification._
 
 ### DeleteMessageAsync
 1. MessageDeleted (all connections related to channel members). MessageId
