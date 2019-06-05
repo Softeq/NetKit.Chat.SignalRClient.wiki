@@ -11,6 +11,7 @@
 
 ### AddMessageAsync
 1. MessageAdded (all except caller connectionId). MessageResponse
+2. Pass clientConnectionId in request model to exclude caller notification.
 
 ### DeleteMessageAsync
 1. MessageDeleted (all connections related to channel members). MessageId
@@ -23,8 +24,9 @@
 1. LastReadMessageChanged (all connections related to channel members except caller connectionIds). ChannelId
 
 ### InviteMemberAsync
-1. MemberJoined (added member connectionsIds, should be personalized). ChannelSummaryResponse
-2. System Message - MemberJoined - MessageAdded (all connections related to channel members). MessageResponse
+1. Pass clientConnectionId in request model to exclude caller notification.
+2. MemberJoined (added member connectionsIds, should be personalized). ChannelSummaryResponse
+3. System Message - MemberJoined - MessageAdded (all connections related to channel members). MessageResponse
 
 ### InviteMultipleMembersAsync
 1. MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse
