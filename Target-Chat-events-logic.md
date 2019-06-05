@@ -33,9 +33,9 @@
 1. YouAreDeleted (all connections related to deleted member). ChannelId
 2. System Message - MemberDeleted - MessageAdded (all except deleted member connectionIds). MessageResponse
 
-### JoinToChannelAsync
-1. MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse
-2. System Message - MemberJoined - MessageAdded (all except caller connectionId). MessageResponse
+### ~~JoinToChannelAsync~~
+1. ~~MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse~~
+2. ~~System Message - MemberJoined - MessageAdded (all except caller connectionId). MessageResponse~~
 
 ### CreateChannelAsync
 1. MemberJoined (all connections related to channel members except caller connectionId, should be personalized). ChannelSummaryResponse
