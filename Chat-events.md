@@ -31,7 +31,7 @@
 1. MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse
 
 ### DeleteMemberAsync (only for group chat)
-1. YouAreDeleted (all connections related to deleted member). ChannelId
+1. MemberLeft (all connections related to deleted member). ChannelId
 2. System Message - MemberDeleted - MessageAdded (all except deleted member connectionIds). MessageResponse
 
 ### ~~JoinToChannelAsync~~
