@@ -20,12 +20,11 @@
 1. MessageUpdated (all connections related to channel members). MessageResponse
 
 ### MarkAsReadMessageAsync
-1. LastReadMessageChanged (all connections related to channel members except caller connectionIds). ChannelId
+1. LastReadMessageChanged (all connections related to channel members (TODO except caller connectionIds)). ChannelId
 
 ### InviteMemberAsync
-1. _Pass clientConnectionId in request model to exclude caller notification._
-2. MemberJoined (added member connectionsIds, should be personalized). ChannelSummaryResponse
-3. System Message - MemberJoined - MessageAdded (all connections related to channel members). MessageResponse
+1. MemberJoined (added member connectionsIds). Personalized ChannelSummaryResponse
+2. System Message - MemberJoined - MessageAdded (all connections related to channel members). MessageResponse
 
 ### InviteMultipleMembersAsync
 1. MemberJoined (all connections related to channel members). MemberSummaryResponse, ChannelSummaryResponse
@@ -35,13 +34,13 @@
 2. System Message - MemberDeleted - MessageAdded (all except deleted member connectionIds). MessageResponse
 
 ### CreateChannelAsync
-1. MemberJoined (all connections related to channel members except caller connectionId, should be personalized). ChannelSummaryResponse
+1. MemberJoined (all connections related to channel members except caller connectionId). Personalized ChannelSummaryResponse
 
 ### CreateDirectChannelAsync
-1. MemberJoined (all connections related to channel members except caller connectionId, should be personalized). ChannelSummaryResponse
+1. MemberJoined (all connections related to channel members (TODO except caller connectionId)). Personalized ChannelSummaryResponse
 
 ### UpdateChannelAsync
-1. ChannelUpdated (all connections related to channel members except caller connectionId). ChannelSummaryResponse
+1. ChannelUpdated (all connections related to channel members (TODO except caller connectionId)). ChannelSummaryResponse
 2. System Message (Conditional (name changed, photo changed)) - MessageAdded (all connections related to channel members). MessageResponse
 
 ### CloseChannelAsync
